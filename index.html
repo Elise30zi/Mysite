@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="lv">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MA VIE SIA</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    html, body {
+      font-family: Arial, sans-serif;
+      background-color: #a40000;
+      color: white;
+      scroll-behavior: smooth;
+      font-size: 20px;
+    }
+    section {
+      height: 100vh;
+      padding: 60px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+    .hero {
+      background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+                  url('https://plus.unsplash.com/premium_photo-1661504542020-f833d441f09f?q=80&w=1332&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D') no-repeat center center/cover;
+      color: white;
+      text-align: center;
+    }
+    .hero h1 {
+      font-size: 60px;
+      font-family: 'Times New Roman', serif;
+      font-weight: bold;
+      margin-bottom: 20px;
+    }
+    .hero p {
+      font-size: 24px;
+      max-width: 800px;
+      margin: 0 auto 30px auto;
+    }
+    .btn {
+      padding: 15px 30px;
+      font-size: 20px;
+      background-color: white;
+      color: #a40000;
+      border: none;
+      cursor: pointer;
+      border-radius: 5px;
+      text-decoration: none;
+    }
+    h2 {
+      font-size: 36px;
+      margin-bottom: 30px;
+      text-transform: uppercase;
+    }
+    .services div, .advantages div, .process div {
+      margin-bottom: 25px;
+    }
+    .contact-info {
+      font-size: 24px;
+    }
+    .mail-icon {
+      font-size: 40px;
+      margin-right: 10px;
+      vertical-align: middle;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- 1. GALVENAIS EKRĀNS -->
+  <section class="hero" id="home">
+    <h1>MA VIE SIA</h1>
+    <p>Mēs specializējamies e-komercijas un mārketinga konsultācijās, palīdzot uzņēmumiem attīstīties digitālajā vidē. Mūsu risinājumi balstās uz reāliem datiem, stratēģiju un pieredzi.</p>
+    <a href="#contacts" class="btn">Kontakti</a>
+  </section>
+
+  <!-- 2. PAR MUMS -->
+  <section id="about">
+    <h2>Mūsu stāsts</h2>
+    <p>MA VIE SIA ir dibināta ar mērķi palīdzēt uzņēmumiem pielāgoties mainīgajai digitālajai videi. Mūsu komanda apvieno tehniskās zināšanas ar radošu domāšanu, piedāvājot klientiem pilnu atbalstu viņu ceļā uz izaugsmi. Mēs ne tikai analizējam, bet arī īstenojam. Darbojamies ar uzņēmumiem dažādās nozarēs un mērogos. Mūsu pieeja ir individuāla, datu balstīta un mērķtiecīga.</p>
+  </section>
+
+  <!-- 3. PAKALPOJUMI -->
+  <section id="services" class="services">
+    <h2>Ko mēs piedāvājam</h2>
+    <div>
+      <strong>E-komercijas stratēģija</strong><br>
+      Mēs analizējam jūsu biznesu un izstrādājam pielāgotu e-komercijas ceļa karti. No platformas izvēles līdz klientu pieredzei.
+    </div>
+    <div>
+      <strong>Digitālā mārketinga konsultācijas</strong><br>
+      Veidojam spēcīgas reklāmas kampaņas, SEO stratēģijas un sociālo mediju vadību, kas rada reālu rezultātu.
+    </div>
+    <div>
+      <strong>Datu analīze un optimizācija</strong><br>
+      Mēs izmantojam analītikas rīkus, lai uzlabotu jūsu kampaņu efektivitāti un palielinātu ieguldījumu atdevi.
+    </div>
+  </section>
+
+  <!-- 4. PRIEKŠROCĪBAS -->
+  <section id="advantages" class="advantages">
+    <h2>Kāpēc izvēlēties mūs</h2>
+    <div>
+      <strong>Praktiska pieredze</strong><br>
+      Mūsu konsultanti ir strādājuši ar desmitiem zīmolu visā Eiropā.
+    </div>
+    <div>
+      <strong>Personalizēta pieeja</strong><br>
+      Katrs klients ir unikāls — mēs nepiedāvājam risinājumus "no plaukta".
+    </div>
+    <div>
+      <strong>Ilgtspējīgi rezultāti</strong><br>
+      Mūsu mērķis nav tikai "uzsist ciparu", bet radīt ilgtermiņa vērtību.
+    </div>
+  </section>
+
+  <!-- 5. MŪSU PROCESA POSMI -->
+  <section id="process" class="process">
+    <h2>Kā mēs strādājam</h2>
+    <div>
+      <strong>1. Diagnostika un analīze</strong><br>
+      Izprotam jūsu uzņēmuma situāciju un vajadzības, analizējam tirgu un konkurentus.
+    </div>
+    <div>
+      <strong>2. Stratēģijas izstrāde</strong><br>
+      Veidojam konkrētu rīcības plānu, kas balstīts uz datiem un jūsu mērķiem.
+    </div>
+    <div>
+      <strong>3. Īstenošana un atbalsts</strong><br>
+      Palīdzam ieviest risinājumus un nodrošinām nepārtrauktu sadarbību un uzraudzību.
+    </div>
+  </section>
+
+  <!-- 6. KONTAKTI -->
+  <section id="contacts">
+    <h2>Sazinieties ar mums</h2>
+    <p class="contact-info">
+      <span class="mail-icon">📧</span>
+      Rakstiet uz e-pastu: <strong>info@mavie.services</strong><br><br>
+      Mēs atbildēsim 24 stundu laikā un palīdzēsim atrast piemērotāko risinājumu jūsu uzņēmumam. Uzticiet savu attīstību profesionāļiem.
+    </p><br><br>
+    <p class="contact-info">
+      Adrese: <strong>17 - 2 Asteru iela, Jelgava, LV-3001</strong>
+    </p>
+  </section>
+
+</body>
+</html>
